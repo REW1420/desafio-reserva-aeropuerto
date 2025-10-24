@@ -1,0 +1,62 @@
+.user-flights-container {
+  padding: 2rem;
+  color: #f5f7fa;
+  background-color: #0b1120;
+  min-height: 100vh;
+}
+
+.section-title {
+  font-size: 1.6rem;
+  font-weight: 600;
+  color: #fff;
+  margin-bottom: 1.5rem;
+}
+
+.table-wrapper {
+  overflow-x: auto;
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  border-radius: 8px;
+  background-color: #1a2234;
+}
+
+.table th, .table td {
+  padding: 0.8rem 1rem;
+  text-align: left;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.table th {
+  color: #a3b3d1;
+  font-weight: 600;
+}
+
+.table td {
+  color: #e0e6f0;
+}
+
+.table tr:hover {
+  background-color: #232e48;
+}
+
+.btn-brand {
+  background-color: #007bff;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  padding: 0.4rem 0.8rem;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.btn-brand:hover {
+  background-color: #0056b3;
+}
+
+.muted {
+  text-align: center;
+  opacity: 0.6;
+}
